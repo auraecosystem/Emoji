@@ -1,3 +1,4 @@
 Welcome to the showdown wiki!
 
-+ [extensions](extensions)
++ [extensions](Extensions)
++ [divergences](Known Differences in Output)
