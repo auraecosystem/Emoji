@@ -1,5 +1,3 @@
-## Known Differences in Output
-
 In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.  What follows is a list of all known deviations.  Please file an issue if you find more.
 
   * This release uses the HTML parser from Markdown 1.0.2b2,
