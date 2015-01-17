@@ -1,5 +1,3 @@
-## Extensions
-
 Showdown allows additional functionality to be loaded via extensions.
 
 ### Client-side Extension Usage
@@ -91,4 +89,4 @@ Second, client-side extensions should add a property onto `Showdown.extensions` 
 
 ### Testing Extensions
 
-The showdown test runner is setup to automatically test cases for extensions.  To add test cases for an extension, create a new folder under `./test/extensions` which matches the name of the `.js` file in `./src/extensions`.  Place any test cases into the filder using the md/html format and they will automatically be run when tests are run.
+The showdown test runner is setup to automatically test cases for extensions.  To add test cases for an extension, create a new folder under `./test/extensions` which matches the name of the `.js` file in `./src/extensions`.  Place any test cases into the filter using the md/html format and they will automatically be run when tests are run.
