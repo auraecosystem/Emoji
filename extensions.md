@@ -21,6 +21,16 @@ var mine = require('./custom-extensions/mine');
 var converter = new Showdown.converter({ extensions: ['twitter', mine] });
 ```
 
+## List of known extensions
+
++ twitter
++ table
++ prettify
++ github
+
+### Community
++ [showdown-icon](https://github.com/dbtek/showdown-icon)
+
 ## Creating Markdown Extensions
 
 A showdown extension is simply a function which returns an array of language extensions and/or output modifiers:
