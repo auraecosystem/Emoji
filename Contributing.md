@@ -7,4 +7,4 @@
 
 ### Extension Requests
 
-+ showdown-xss output extension (See issue #70)
++ showdown-xss output extension (See bug [#70](../../issues/70))
