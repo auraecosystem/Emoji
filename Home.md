@@ -4,7 +4,7 @@ Welcome to the showdown wiki!
 + [Known Differences in Output](divergences)
 + [Contributing](contributing)
 
-## Known Users
+## As used by the following companies
 
 + Metadot
 + Ghost
