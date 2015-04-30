@@ -4,8 +4,10 @@ Welcome to the showdown wiki!
 + [Known Differences in Output](divergences)
 + [Contributing](contributing)
 
-## As used by the following companies
+## Known to be used at
 
-+ Metadot
 + Ghost
-+ You?
++ Facebook
++ Meteor
++ Metadot
++ You? Let us know in [google group](https://groups.google.com/forum/#!forum/showdownjs)
