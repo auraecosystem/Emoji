@@ -30,6 +30,7 @@ var converter = new Showdown.converter({ extensions: ['twitter', mine] });
 
 ### Community
 + [showdown-icon](https://github.com/dbtek/showdown-icon)
++ [showdown-xss-filter](https://github.com/VisionistInc/showdown-xss-filter)
 
 ## Creating Markdown Extensions
 
