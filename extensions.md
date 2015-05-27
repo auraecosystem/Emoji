@@ -6,7 +6,7 @@ Showdown allows additional functionality to be loaded via extensions.
 <script src="src/showdown.js" />
 <script src="src/extensions/twitter.js" />
 
-var converter = new Showdown.converter({ extensions: ['twitter'] });
+var converter = new showdown.Converter({ extensions: ['twitter'] });
 ```
 
 ### Server-side Extension Usage
@@ -14,11 +14,11 @@ var converter = new Showdown.converter({ extensions: ['twitter'] });
 ```js
 // Using a bundled extension
 var Showdown = require('showdown');
-var converter = new Showdown.converter({ extensions: ['twitter'] });
+var converter = new showdown.Converter({ extensions: ['twitter'] });
 
 // Using a custom extension
 var mine = require('./custom-extensions/mine');
-var converter = new Showdown.converter({ extensions: ['twitter', mine] });
+var converter = new showdown.Converter({ extensions: ['twitter', mine] });
 ```
 
 ## List of known extensions
@@ -92,7 +92,9 @@ Second, client-side extensions should add a property onto `Showdown.extensions` 
   };
 
   // Client-side export
-  if (typeof window !== 'undefined' && window.Showdown && window.Showdown.extensions) { window.Showdown.extensions.demo = demo; }
+  if (typeof window !== 'undefined' && window.showdown && window.showdown.extensions) {
+    window.Showdown.extensions.demo = demo;
+  }
   // Server-side export
   if (typeof module !== 'undefined') module.exports = demo;
 }());
