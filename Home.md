@@ -3,7 +3,7 @@ Welcome to the showdown wiki!
 + [Extensions](extensions)
 + [Known Differences in Output](divergences)
 + [Contributing](contributing)
-+ Tutorials:
++ Tutorials
   + [Tutorial: Markdown editor using Showdown](https://github.com/showdownjs/showdown/wiki/Tutorial:-Markdown-editor-using-Showdown)
 
 ## Known to be used at
