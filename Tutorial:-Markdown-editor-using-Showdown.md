@@ -1,5 +1,3 @@
-# Tutorial: Markdown editor using showdown
-
 ## Introduction
 
 In this tutorial we will create a simple browser markdown editor using showdown and some extensions. The purpose is to show and easy it is to include and configure showdown in your project.
