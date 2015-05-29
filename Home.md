@@ -1,5 +1,6 @@
 Welcome to the showdown wiki!
 
++ [Markdown's XSS Vulnerability (and how to mitigate it)](https://github.com/showdownjs/showdown/wiki/Markdown's-XSS-Vulnerability-(and-how-to-mitigate-it))
 + [Extensions](extensions)
 + [Known Differences in Output](https://github.com/showdownjs/showdown/wiki/Known-Differences-in-Output)
 + [Contributing](contributing)
