@@ -93,7 +93,7 @@ Second, client-side extensions should add a property onto `Showdown.extensions` 
 
   // Client-side export
   if (typeof window !== 'undefined' && window.showdown && window.showdown.extensions) {
-    window.Showdown.extensions.demo = demo;
+    window.showdown.extensions.demo = demo;
   }
   // Server-side export
   if (typeof module !== 'undefined') module.exports = demo;
