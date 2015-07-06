@@ -100,6 +100,20 @@ Second, client-side extensions should add a property onto `Showdown.extensions` 
 }());
 ```
 
+### Gotchas
+
+Showdown does the following escape/normalization:
+
+ - Replaces `~` (tilde) with `~T`
+ - Replaces `$` (dollar sign) with `~D`
+ - Normalizes line endings (`\r`, `\r\n` are converted into `\n`)
+ - uses `\r` as a char placeholder
+
+This happens **before language extensions** are run, which means that if your extension relies on any of those chars, you have to take this into consideration and make the appropriate modifications.
+
+**This only applies to language extensions since these chars are unescaped before output extensions are run.**
+
+
 ### Testing Extensions
 
 The showdown test runner is setup to automatically test cases for extensions.  To add test cases for an extension, create a new folder under `./test/extensions` which matches the name of the `.js` file in `./src/extensions`.  Place any test cases into the filter using the md/html format and they will automatically be run when tests are run.
