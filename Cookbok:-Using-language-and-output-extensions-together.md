@@ -1,4 +1,4 @@
-Showdown let's you use and define extensions that act on the same block.
+Showdown let's you use and define any number of extensions that act on the same block, that can be ran sequentially or at different moments.
 This enables you to pre-parse/mark a block of text but defer any modifications for last by using a combination of a language extension and a output extensions.
 
 This is useful if you, for instance, don't want showdown to parse the contents of your new language construct.
@@ -40,4 +40,4 @@ showdown.extension('myExt', function() {
 ```
 Basically, in this example, we created a lang extension that looks for the pseudo tags `%start%` and `%end%`, extract everything in between and saves it in a variable. The contents are replaced by a placeholder, so we can know the exact position where the text was extracted.
 
-Later, after showdown has finished parsing everything, the output extension replaces the placeholder with it's proper content.
+Later, after showdown has finished parsing everything, the output extension replaces the placeholder with the saved content.
