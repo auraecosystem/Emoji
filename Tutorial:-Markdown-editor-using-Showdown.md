@@ -44,6 +44,7 @@ Start by creating a basic html5 html file:
   <meta charset="UTF-8"/>
   <link rel="stylesheet" href="css/style.css"/>
 </head>
+<body>
 
   <textarea id="sourceTA" rows="10" cols="82"></textarea>
   <hr/>
@@ -51,7 +52,6 @@ Start by creating a basic html5 html file:
   <hr/>
   <div id="targetDiv"></div>
 
-<body>
 </body>
 </html>
 ```
