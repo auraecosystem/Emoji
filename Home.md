@@ -6,6 +6,8 @@ Welcome to the showdown wiki!
 + [Contributing](contributing)
 + Tutorials
   + [Markdown editor using Showdown](https://github.com/showdownjs/showdown/wiki/Tutorial:-Markdown-editor-using-Showdown)
++ Cookbook
+  + [Using language and output extensions together](https://github.com/showdownjs/showdown/wiki/Cookbook:-Using-language-and-output-extensions-on-the-same-block)
 
 ## Known to be used at
 
