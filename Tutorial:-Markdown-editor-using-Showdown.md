@@ -1,15 +1,15 @@
 ## Introduction
 
-In this tutorial we will create a simple browser markdown editor using showdown and some extensions. The purpose is to show and easy it is to include and configure showdown in your project.
+In this tutorial we will create a simple browser markdown editor using showdown and some of its extensions. The purpose is to show how easy it is to include and configure showdown in your project.
 
 You can see the working fiddle example [**here**][1]
 
 ## Preparation
 
-Showdown core library doesn't have any dependencies so the setup is pretty easy. However, we strongly encourage people to use [**bower package manager**](http://bower.io/) to manage their dependencies.
+Showdown core library doesn't have any dependencies so the setup is pretty straightfoward. However, we strongly encourage people to use a package manager such as [**bower**](http://bower.io/) or [](http://npmjs.com) to manage project dependencies.
 
 Create a directory called `showdown-editor` and recreate the following file structure:
-```bash
+```
 showdown-editor
 ├── index.html
 ├── bower.json
@@ -31,7 +31,7 @@ To install showdown, run the following command (inside showdown-editor directory
 ```bash
 bower install showdown --save
 ```
-This installs showdown inside the `bower_components` directory and save showdown as a dependency in `bower.json` file.
+This installs showdown inside the `bower_components` directory and save showdown as a dependency in the `bower.json` file.
 
 ## index.html
 
@@ -91,7 +91,7 @@ function run() {
 }
 ```
 
-The `script.js` file is pretty straighforward. When the runBtn is clicked, it gets the text of the textarea, passes it through showdown that converts the markdown into html. The output is then put inside the div (replacing the previous content).
+The `script.js` file is pretty straighforward. When the `runBtn` button is clicked, it gets the text of the textarea, passes it through showdown that converts the markdown into html. The output is then put inside the div (replacing the previous content).
 
 
 
