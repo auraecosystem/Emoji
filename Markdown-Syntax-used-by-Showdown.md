@@ -1,3 +1,7 @@
+Showdown tries to be as close as possible to [John Gruber's original spec][markdown-spec] and markdown.pl (John Gruber's perl markdown parser).
+
+Where it has do differ (due to spec inconsistencies, for instance), showdown tries to follow the author's recommendation or the community perceived consensus as discussed in the markdown's mailing list (you can check the [archive here][md-mailinglist-archive]).
+
 In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.  What follows is a list of all known deviations.  Please file an issue if you find more.
 
   * This release uses the HTML parser from Markdown 1.0.2b2,
@@ -77,3 +81,7 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
         </a>
 
     Showdown won't.  But still, don't do that.
+
+
+[markdown-spec]: http://daringfireball.net/projects/markdown/
+[md-mailinglist-archive]: https://pairlist6.pair.net/pipermail/markdown-discuss/
