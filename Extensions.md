@@ -21,18 +21,6 @@ var mine = require('./custom-extensions/mine');
 var converter = new showdown.Converter({ extensions: ['twitter', mine] });
 ```
 
-## List of known extensions
-
-If you have a showdown extension you would like to add here, you can raise an issue to let us know.
-
-+ [twitter](https://github.com/showdownjs/twitter-extension)
-+ [prettify](https://github.com/showdownjs/prettify-extension)
-
-### Community
-+ [showdown-icon](https://github.com/dbtek/showdown-icon)
-+ [showdown-xss-filter](https://github.com/VisionistInc/showdown-xss-filter)
-+ [showdown-toc](https://github.com/ravisorg/showdown-toc)
-
 ## Creating Markdown Extensions
 
 A showdown extension is simply a function which returns an array of language extensions and/or output modifiers:
