@@ -19,4 +19,16 @@ Welcome to the showdown wiki!
  - [Stackexchange](http://stackexchange.com/) - forked as [PageDown](https://code.google.com/p/pagedown/)
  - [docular](https://github.com/Vertafore/docular)
  - [and some others...](https://www.npmjs.com/browse/depended/showdown)
- - You? Let us know in [google group](https://groups.google.com/forum/#!forum/showdownjs)
+ - You? Let us know, open an issue!
+
+## List of known extensions
+
++ [twitter](https://github.com/showdownjs/twitter-extension)
++ [prettify](https://github.com/showdownjs/prettify-extension)
+
+### Community
++ [showdown-icon](https://github.com/dbtek/showdown-icon)
++ [showdown-xss-filter](https://github.com/VisionistInc/showdown-xss-filter)
++ [showdown-toc](https://github.com/ravisorg/showdown-toc)
+
+If you have a showdown extension you would like to add here, you can raise an issue to let us know.
