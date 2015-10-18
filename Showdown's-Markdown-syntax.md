@@ -99,7 +99,7 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
     If you need more, you can escape them with backslashes.
 
 
-   * A list is **single paragraph** if it has only **1 line-break separating items** and it becomes **multi paragraph if ANY of its items is separated by 2 line-breaks**:
+  * A list is **single paragraph** if it has only **1 line-break separating items** and it becomes **multi paragraph if ANY of its items is separated by 2 line-breaks**:
 
    ```md
     - foo
@@ -126,14 +126,7 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
         Here's an empty title on an inline-style
         ![image](http://w3.org/Icons/valid-xhtml10).
 
-    I tried to replicate this to clean up my diffs during
-    testing, but I went too far: now Showdown also makes
-    empty titles for reference-style images:
-
-        Showdown  makes an empty title for
-        reference-style ![images][] too.
-
-        [images]: http://w3.org/Icons/valid-xhtml10
+    Showdown doesn't
 
 
   * With crazy input, Markdown will mistakenly put
