@@ -2,6 +2,7 @@ Welcome to the showdown wiki!
 
 + [Showdown's markdown Syntax](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax)
 + [Known Differences in Output](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax)
++ [CLI Tool](https://github.com/showdownjs/showdown/wiki/CLI-tool)
 + [Markdown's XSS Vulnerability (and how to mitigate it)](https://github.com/showdownjs/showdown/wiki/Markdown's-XSS-Vulnerability-(and-how-to-mitigate-it))
 + [Extensions](extensions)
 + [Contributing](contributing)
