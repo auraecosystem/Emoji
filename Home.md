@@ -1,4 +1,4 @@
-Welcome to the showdown wiki!
+## Navigation
 
 + [Showdown's markdown Syntax](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax)
 + [Known Differences in Output](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax)
