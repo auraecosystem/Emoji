@@ -11,10 +11,12 @@ Welcome to the showdown wiki!
 + Cookbook
   + [Using language and output extensions together](https://github.com/showdownjs/showdown/wiki/Cookbook:-Using-language-and-output-extensions-on-the-same-block)
 
-## Known to be used at
+## Who uses Showdown (or a fork)
 
-+ Ghost
-+ Facebook
-+ Meteor
-+ Metadot
-+ You? Let us know in [google group](https://groups.google.com/forum/#!forum/showdownjs)
+ - [GoogleCloudPlatform](https://github.com/GoogleCloudPlatform)
+ - [Ghost](https://ghost.org/)
+ - [Meteor](https://www.meteor.com/)
+ - [Stackexchange](http://stackexchange.com/) - forked as [PageDown](https://code.google.com/p/pagedown/)
+ - [docular](https://github.com/Vertafore/docular)
+ - [and some others...](https://www.npmjs.com/browse/depended/showdown)
+ - You? Let us know in [google group](https://groups.google.com/forum/#!forum/showdownjs)
