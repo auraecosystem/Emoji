@@ -68,6 +68,160 @@ Blockquotes can have multiple paragraphs and can have other block elements insid
 > - with items
 ```
 
+## Bold and Italic
+
+You can make text bold or italic.
+
+    *This text will be italic*
+    **This text will be bold**
+
+Both bold and italic can use either a \* or an \_ around the text for styling. This allows you to combine both bold and italic if needed.
+
+    **Everyone _must_ attend the meeting at 5 o'clock today.**
+
+## Lists
+
+### Unordered lists
+
+You can make an unordered list by preceding list items with either a * or a -.
+
+```md
+* Item
+* Item
+* Item
+```
+```
+- Item
+- Item
+- Item
+```
+
+### Ordered lists
+
+You can make an ordered list by preceding list items with a number.
+
+```md
+1. Item 1
+2. Item 2
+3. Item 3
+```
+
+### Nested lists
+
+You can create nested lists by indenting list items by *three** spaces.
+
+```md
+1. Item 1
+   1. A corollary to the above item.
+   2. Yet another point to consider.
+2. Item 2
+   * A corollary that does not need to be ordered.
+   * This is indented four spaces, because it's two spaces further than the item above.
+   * You might want to consider making a new list.
+3. Item 3
+```
+
+## Code formatting
+
+### Inline formats
+
+Use single backticks (`) to format text in a special monospace format. Everything within the backticks appear as-is, with no other special formatting.
+
+    Here's an idea: why don't we take `SuperiorProject` and turn it into `**Reasonable**Project`.
+
+### Multiple lines
+
+To create blocks of code you should indent it by four spaces.
+
+```
+    this is a piece
+    of
+    code
+```
+
+If the options `ghCodeBlocks` is activated (which is by default), you can use triple backticks (```) to format text as its own distinct block.
+
+Check out this neat program I wrote:
+
+    ```
+    x = 0
+    x = 2 + 2
+    what is x
+    ```
+
+## Links
+
+### Inline
+
+You can create an inline link by wrapping link text in brackets ( `[ ]` ), and then wrapping the link in parentheses ( `( )` ).
+
+For example, to create a hyperlink to github.com/showdownjs/showdown, with a link text that says, Get Showdown!, you'd write this in Markdown: `[Get Showdown!](https://github.com/showdownjs/showdown)`.
+
+### Reference Style
+
+You can also use the reference style, like this:
+
+```
+this is a [link to google][1]
+
+some other text
+
+[1]: www.google.com
+```
+
+## Images
+
+Markdown uses an image syntax that is intended to resemble the syntax for links, also allowing for two styles: inline and reference.
+
+### Inline
+
+Inline image syntax looks like this:
+
+    ![Alt text](/path/to/img.jpg)
+
+    ![Alt text](/path/to/img.jpg "Optional title")
+
+That is:
+
+ + An exclamation mark: !;
+ + followed by a set of square brackets, containing the alt attribute text for the image;
+ + followed by a set of parentheses, containing the URL or path to the image, and an optional title attribute enclosed in double or single quotes.
+
+
+### Reference Style
+
+Reference-style image syntax looks like this:
+
+    ![Alt text][id]
+
+Where “id” is the name of a defined image reference. Image references are defined using syntax identical to link references:
+
+    [id]: url/to/image  "Optional title attribute"
+
+### Image dimensions
+
+When the option `parseImgDimension`is activated, you can also define the image dimensions, like this:
+
+    ![Alt text](/path/to/img.jpg=250x250 "Optional title")
+
+## Tables
+
+# Tables
+
+Tables aren't part of the core Markdown spec, but they are part of GFM and Showdown supports them by turning on the option `tables`.
+
+```
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| **col 3 is**  | right-aligned | $1600 |
+| col 2 is      | *centered*    |   $12 |
+| zebra stripes | ~~are neat~~  |    $1 |
+```
+Colons can be used to align columns.
+
+Keep in mind that, contrary to GFM, the outer pipes (`|`) are **NOT** optional. But you you don't need to make the raw Markdown line up prettily.
+
+You can also use other markdown syntax inside them.
 
 ## Known differences and Gotchas
 
