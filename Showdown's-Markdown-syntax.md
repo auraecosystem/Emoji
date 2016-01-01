@@ -55,6 +55,10 @@ This is an H2
 -------------
 ```
 
+Showdown generates bookmarks anchors in titles automatically, by adding an id property to an heading.
+This behavior can be modified or disabled with options. See the option section in the README.md file
+for more information.
+
 **Note:**    
 In live preview editors, when a paragraph is followed by a list it can cause an awkward effect.
 
@@ -94,6 +98,16 @@ You can make text bold or italic.
 Both bold and italic can use either a \* or an \_ around the text for styling. This allows you to combine both bold and italic if needed.
 
     **Everyone _must_ attend the meeting at 5 o'clock today.**
+
+## Strikethrough
+
+With the option "strikethrough" enabled, Showdown supports strikethrough elements.
+The syntax is the same as GFM, that is, by adding two tilde (`~~`) characters around
+a word or groups of words.
+
+```md
+a ~~strikethrough~~ element
+```
 
 ## Lists
 
@@ -167,6 +181,27 @@ If the options `ghCodeBlocks` is activated (which is by default), you can use tr
 
 ## Links
 
+### Simple
+
+If you wrap a valid URL or email in `<>` it will be turned into a link whose text is the link itself.
+
+```md
+link to <http://www.google.com/>
+
+this is my email <somedude@mail.com>
+```
+
+In the case of email addreses, Showdown will also perform a bit of randomized decimal and hex entity-encoding to help obscure your address from address-harvesting spambots
+
+With the option "simplifiedAutoLink" enabled, Showdown will turn every valid URL it finds in the text body
+to links automatically for you, without the need to wrap them in `<>`.
+
+```md
+link to http://www.google.com/
+
+this is my email somedude@mail.com
+```
+
 ### Inline
 
 You can create an inline link by wrapping link text in brackets ( `[ ]` ), and then wrapping the link in parentheses ( `( )` ).
@@ -237,6 +272,32 @@ You can also use other markdown syntax inside them.
 | col 2 is      | *centered*    |   $12 |
 | zebra stripes | ~~are neat~~  |    $1 |
 ```
+
+## Escaping markdown entities
+
+Showdown allows you to use backslash (`\`) escapes to generate literal characters which would otherwise have special meaning in markdown’s syntax. For example, if you wanted to surround a word with literal underscores (instead of an HTML `<em>` tag), you can use backslashes before the unserscores, like this:
+
+```md
+\_literal underscores\_
+```
+
+Showdown provides backslash escapes for the following characters:
+
+```
+\   backslash
+`   backtick
+*   asterisk
+_   underscore
+{}  curly braces
+[]  square brackets
+()  parentheses
+#   hash mark
++   plus sign
+-   minus sign (hyphen)
+.   dot
+!   exclamation mark
+```
+
 
 ## Known differences and Gotchas
 
