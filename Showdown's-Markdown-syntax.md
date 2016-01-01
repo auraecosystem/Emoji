@@ -8,7 +8,7 @@ This document provides a quick description the syntax supported and the differen
 
 ## Paragraphs
 
-Paragraphs in Markdown are just one or more lines of consecutive text followed by one or more blank lines.
+Paragraphs in Showdown are just **one or more lines of consecutive text** followed by one or more blank lines.
 
 ```md
 On July 2, an alien mothership entered Earth's orbit and deployed several dozen 
@@ -17,6 +17,22 @@ saucer-shaped "destroyer" spacecraft, each 15 miles (24 km) wide.
 On July 3, the Black Knights, a squadron of Marine Corps F/A-18 Hornets, 
 participated in an assault on a destroyer near the city of Los Angeles.
 ```
+
+The implication of the “one or more consecutive lines of text” is that Showdown supports 
+“hard-wrapped” text paragraphs. This means the following examples produce the same output:
+
+```md
+A very long line of text
+```
+
+```md
+A very
+long line
+of text
+```
+
+If you DO want to add soft line breaks (which translate to `<br>` in HTML) to a paragraph, 
+you can do so by adding to space characters to the end of the line (`  `).
 
 ## Headings
 
@@ -141,7 +157,7 @@ To create blocks of code you should indent it by four spaces.
 
 If the options `ghCodeBlocks` is activated (which is by default), you can use triple backticks (```) to format text as its own distinct block.
 
-Check out this neat program I wrote:
+    Check out this neat program I wrote:
 
     ```
     x = 0
@@ -206,9 +222,13 @@ When the option `parseImgDimension`is activated, you can also define the image d
 
 ## Tables
 
-# Tables
-
 Tables aren't part of the core Markdown spec, but they are part of GFM and Showdown supports them by turning on the option `tables`.
+
+Colons can be used to align columns.
+
+Keep in mind that, contrary to GFM, the outer pipes (`|`) are **NOT** optional. But you don't need to make the raw Markdown line up prettily.
+
+You can also use other markdown syntax inside them.
 
 ```
 | Tables        | Are           | Cool  |
@@ -217,38 +237,24 @@ Tables aren't part of the core Markdown spec, but they are part of GFM and Showd
 | col 2 is      | *centered*    |   $12 |
 | zebra stripes | ~~are neat~~  |    $1 |
 ```
-Colons can be used to align columns.
-
-Keep in mind that, contrary to GFM, the outer pipes (`|`) are **NOT** optional. But you you don't need to make the raw Markdown line up prettily.
-
-You can also use other markdown syntax inside them.
 
 ## Known differences and Gotchas
 
 In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.  What follows is a list of all known deviations.  Please file an issue if you find more.
-
-  * This release uses the HTML parser from Markdown 1.0.2b2,
-    which means it fails `Inline HTML (Advanced).text` from
-    the Markdown test suite:
-
-        <div>
-        <div>
-        unindented == broken
-        </div>
-        </div>
 
   * Showdown doesn't support the markdown="1" attribute:
 
         <div markdown="1">
              Markdown does *not* work in here.
         </div>
+    A fix for this is currently under works
 
 
   * You can only nest square brackets in link titles to a
     depth of two levels:
 
-        [[fine]](http://www.attacklab.net/)
-        [[[broken]]](http://www.attacklab.net/)
+        [[fine]](http://www.github.com/)
+        [[[broken]]](http://www.github.com/)
 
     If you need more, you can escape them with backslashes.
 
