@@ -261,7 +261,9 @@ Tables aren't part of the core Markdown spec, but they are part of GFM and Showd
 
 Colons can be used to align columns.
 
-Keep in mind that, contrary to GFM, the outer pipes (`|`) are **NOT** optional. But you don't need to make the raw Markdown line up prettily.
+In the new version, the outer pipes (`|`) are optional, matching GFM spec. 
+
+You also don't need to make the raw Markdown line up prettily.
 
 You can also use other markdown syntax inside them.
 
