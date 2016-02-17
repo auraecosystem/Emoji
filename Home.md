@@ -30,5 +30,6 @@
 + [showdown-icon](https://github.com/dbtek/showdown-icon)
 + [showdown-xss-filter](https://github.com/VisionistInc/showdown-xss-filter)
 + [showdown-toc](https://github.com/ravisorg/showdown-toc)
++ [showdown-footnotes](https://github.com/Kriegslustig/showdown-footnotes)
 
 If you have a showdown extension you would like to add here, you can raise an issue to let us know.
