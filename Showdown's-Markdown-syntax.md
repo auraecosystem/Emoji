@@ -253,7 +253,7 @@ Where “id” is the name of a defined image reference. Image references are de
 
 When the option `parseImgDimension`is activated, you can also define the image dimensions, like this:
 
-    ![Alt text](/path/to/img.jpg=250x250 "Optional title")
+    ![Alt text](/path/to/img.jpg =250x250 "Optional title")
 
 ## Tables
 
