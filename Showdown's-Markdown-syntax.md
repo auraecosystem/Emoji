@@ -305,12 +305,11 @@ _   underscore
 
 In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.  What follows is a list of all known deviations.  Please file an issue if you find more.
 
-  * Showdown doesn't support the markdown="1" attribute:
+  * **Since version 1.4.0, showdown supports the markdown="1" attribute**, but for older versions, this attribute is ignored. This means:
 
         <div markdown="1">
              Markdown does *not* work in here.
         </div>
-    A fix for this is currently under works
 
 
   * You can only nest square brackets in link titles to a
@@ -359,7 +358,7 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
            improbable URL
         </a>
 
-    Showdown won't.  But still, don't do that.
+    Showdown won't (for most cases anyway).  But still, don't do that.
 
 [md-spec]: http://daringfireball.net/projects/markdown/
 [md-newsletter]: https://pairlist6.pair.net/mailman/listinfo/markdown-discuss
