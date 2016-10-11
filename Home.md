@@ -27,10 +27,15 @@
 + [prettify](https://github.com/showdownjs/prettify-extension)
 
 ### Community
-+ [showdown-icon](https://github.com/dbtek/showdown-icon): Glyphicon and font-awesome support in Markdown for Showdown.js
-+ [showdown-xss-filter](https://github.com/VisionistInc/showdown-xss-filter): Showdown.js extension to filter XSS, using leizongmin/js-xss
-+ [showdown-toc](https://github.com/ravisorg/showdown-toc): Table of Contents extension for showdown.js
-+ [showdown-footnotes](https://github.com/Kriegslustig/showdown-footnotes): Simply footnotes for Showdown.js
-+ [katex-latex](https://obedm503.github.io/katex-latex/): Showdown extension to display math using KaTeX and LaTeX or AsciiMath
++ [showdown-icon](https://github.com/dbtek/showdown-icon)   
+Glyphicon and font-awesome support in Markdown for Showdown.js
++ [showdown-xss-filter](https://github.com/VisionistInc/showdown-xss-filter)   
+Showdown.js extension to filter XSS, using leizongmin/js-xss
++ [showdown-toc](https://github.com/ravisorg/showdown-toc)   
+Table of Contents extension for showdown.js
++ [showdown-footnotes](https://github.com/Kriegslustig/showdown-footnotes)   
+Simply footnotes for Showdown.js
++ [katex-latex](https://obedm503.github.io/katex-latex/)   
+Showdown extension to display math using KaTeX and LaTeX or AsciiMath
 
 If you have a showdown extension you would like to add here, you can raise an issue to let us know.
