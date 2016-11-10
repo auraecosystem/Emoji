@@ -250,6 +250,19 @@ You can create nested lists by indenting list items by **four** spaces.
 3.  Item 3
 ```
 
+This behavior is consistent with the original spec but differs from other implementations suck as GFM or commonmark. Prior to version 1.5, you just needed to indent two spaces for it to be considered a sublist.
+
+To nest a third (or more) sublist level, you need to indent 4 extra spaces (or 1 extra tab) for each level.
+
+```
+1.  level 1
+    1.  Level 2
+        *   Level 3
+    2.  level 2
+        1.  Level 3
+1.  Level 1
+```
+
 ### Nested code blocks
 
 You can nest fenced codeblocks the same way you nest other block elements, by indenting by fours spaces or a tab:
