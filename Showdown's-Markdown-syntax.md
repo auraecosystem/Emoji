@@ -109,48 +109,6 @@ a word or groups of words.
 a ~~strikethrough~~ element
 ```
 
-## Lists
-
-### Unordered lists
-
-You can make an unordered list by preceding list items with either a * or a -.
-
-```md
-* Item
-* Item
-* Item
-```
-```
-- Item
-- Item
-- Item
-```
-
-### Ordered lists
-
-You can make an ordered list by preceding list items with a number.
-
-```md
-1. Item 1
-2. Item 2
-3. Item 3
-```
-
-### Nested lists
-
-You can create nested lists by indenting list items by **four** spaces.
-
-```md
-1.  Item 1
-    1. A corollary to the above item.
-    2. Yet another point to consider.
-2.  Item 2
-    * A corollary that does not need to be ordered.
-    * This is indented four spaces
-    * You might want to consider making a new list.
-3.  Item 3
-```
-
 ## Code formatting
 
 ### Inline formats
@@ -178,6 +136,141 @@ If the options `ghCodeBlocks` is activated (which is by default), you can use tr
     x = 2 + 2
     what is x
     ```
+
+## Lists
+
+Showdown supports ordered (numbered) and unordered (bulleted) lists.
+
+### Unordered lists
+
+You can make an unordered list by preceding list items with either a *, a - or a +. Markers are interchangeable too.
+
+```md
+* Item
++ Item
+- Item
+```
+
+### Ordered lists
+
+You can make an ordered list by preceding list items with a number.
+
+```md
+1. Item 1
+2. Item 2
+3. Item 3
+```
+
+It’s important to note that the actual numbers you use to mark the list have no effect on the HTML output Markdown produces. So you can use the same number in all items if you wish to.
+
+### List syntax
+
+List markers typically start at the left margin, but may be indented by up to three spaces. 
+
+```md
+   * this is valid
+   * this is too  
+```
+
+List markers must be followed by one or more spaces or a tab.
+
+To make lists look nice, you can wrap items with hanging indents:
+
+```md
+*   Lorem ipsum dolor sit amet, consectetuer adipiscing elit.
+    Aliquam hendrerit mi posuere lectus. Vestibulum enim wisi,
+    viverra nec, fringilla in, laoreet vitae, risus.
+*   Donec sit amet nisl. Aliquam semper ipsum sit amet velit.
+    Suspendisse id sem consectetuer libero luctus adipiscing.
+```
+
+But if you want to be lazy, you don’t have to
+
+If one list item is separated by a blank line, Showdown will wrap the items in `<p>` tags in the HTML output.
+So this input:
+
+```md
+* Bird
+
+* Magic
+* Johnson
+```
+
+Results in:
+
+```html
+<ul>
+<li><p>Bird</p></li>
+<li><p>Magic</p></li>
+<li><p>Johnson</p></li>
+</ul>
+```
+
+This behavior differs from other markdown implementations such as GFM (github) or commonmark.
+
+### Nested blocks
+
+List items may consist of multiple paragraphs. Each subsequent paragraph in a list item must be indented by either 4 spaces or one tab:
+
+```md
+1.  This is a list item with two paragraphs. Lorem ipsum dolor
+    sit amet, consectetuer adipiscing elit. Aliquam hendrerit
+    mi posuere lectus.
+
+    Vestibulum enim wisi, viverra nec, fringilla in, laoreet
+    vitae, risus. Donec sit amet nisl. Aliquam semper ipsum
+    sit amet velit.
+
+2.  Suspendisse id sem consectetuer libero luctus adipiscing.
+```md
+
+This is valid for other block elements such as blockquotes:
+
+```md
+*   A list item with a blockquote:
+
+    > This is a blockquote
+    > inside a list item.
+```
+
+or event other lists.
+
+### Nested lists
+
+You can create nested lists by indenting list items by **four** spaces.
+
+```md
+1.  Item 1
+    1. A corollary to the above item.
+    2. Yet another point to consider.
+2.  Item 2
+    * A corollary that does not need to be ordered.
+    * This is indented four spaces
+    * You might want to consider making a new list.
+3.  Item 3
+```
+
+### Nested code blocks
+
+You can nest fenced codeblocks the same way you nest other block elements, by indenting by fours spaces or a tab:
+
+```md
+1.  Some code:
+
+    ```js
+    var foo = 'bar';
+    console.log(foo);
+    ```
+```
+
+To put a *indented style* code block within a list item, the code block needs to be indented twice — 8 spaces or two tabs:
+
+```md
+1.  Some code:
+
+        var foo = 'bar';
+        console.log(foo);
+```
 
 ## Links
 
