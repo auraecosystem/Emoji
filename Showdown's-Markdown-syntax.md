@@ -222,7 +222,7 @@ List items may consist of multiple paragraphs. Each subsequent paragraph in a li
     sit amet velit.
 
 2.  Suspendisse id sem consectetuer libero luctus adipiscing.
-```md
+```
 
 This is valid for other block elements such as blockquotes:
 
