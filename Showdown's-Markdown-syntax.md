@@ -436,19 +436,20 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
     - baz
    ```
    becomes
-   ```html
-   <ul>
-     <li><p>foo</p></li>
-     <li><p>bar</p></li>
-     <li><p>baz</p></li>
-   </ul>
-   ```
+
+    ```html
+    <ul>
+      <li><p>foo</p></li>
+      <li><p>bar</p></li>
+      <li><p>baz</p></li>
+    </ul>
+    ```
 
     This new ruleset is based on the comments of Markdown's author John Gruber in the [Markdown discussion list][md-newsletter].
 
 
 
-  * Markdown.pl creates empty title attributes for
+ * Markdown.pl creates empty title attributes for
     inline-style images:
 
         Here's an empty title on an inline-style
@@ -457,13 +458,14 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
     Showdown doesn't
 
 
-  * With crazy input, Markdown will mistakenly put
-    `<strong>` or `<em>` tags in URLs:
+ * With crazy input, Markdown will mistakenly put `<strong>` or `<em>` tags in URLs:
 
-        <a href="<*Markdown adds em tags in here*>">
-           improbable URL
-        </a>
-
+    ```html
+    <a href="<*Markdown adds em tags in here*>">
+    improbable URL
+    </a>
+    ```
+    
     Showdown won't (for most cases anyway).  But still, don't do that.
 
 [md-spec]: http://daringfireball.net/projects/markdown/
