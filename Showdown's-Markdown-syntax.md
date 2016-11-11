@@ -411,14 +411,14 @@ _   underscore
 
 In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.  What follows is a list of all known deviations.  Please file an issue if you find more.
 
-  * **Since version 1.4.0, showdown supports the markdown="1" attribute**, but for older versions, this attribute is ignored. This means:
+* **Since version 1.4.0, showdown supports the markdown="1" attribute**, but for older versions, this attribute is ignored. This means:
 
         <div markdown="1">
              Markdown does *not* work in here.
         </div>
 
 
-  * You can only nest square brackets in link titles to a
+* You can only nest square brackets in link titles to a
     depth of two levels:
 
         [[fine]](http://www.github.com/)
@@ -427,7 +427,7 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
     If you need more, you can escape them with backslashes.
 
 
-  * A list is **single paragraph** if it has only **1 line-break separating items** and it becomes **multi paragraph if ANY of its items is separated by 2 line-breaks**:
+* A list is **single paragraph** if it has only **1 line-break separating items** and it becomes **multi paragraph if ANY of its items is separated by 2 line-breaks**:
 
    ```md
     - foo
@@ -449,7 +449,7 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
 
 
 
- * Markdown.pl creates empty title attributes for
+* Markdown.pl creates empty title attributes for
     inline-style images:
 
         Here's an empty title on an inline-style
@@ -458,7 +458,7 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
     Showdown doesn't
 
 
- * With crazy input, Markdown will mistakenly put `<strong>` or `<em>` tags in URLs:
+* With crazy input, Markdown will mistakenly put `<strong>` or `<em>` tags in URLs:
 
     ```html
     <a href="<*Markdown adds em tags in here*>">
