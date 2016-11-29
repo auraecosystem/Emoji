@@ -8,6 +8,7 @@ You can see the working fiddle example [**here**][1]
 
 Showdown core library doesn't have any dependencies so the setup is pretty straightfoward. However, we strongly encourage people to use a package manager such as [**bower**](http://bower.io/) or [](http://npmjs.com) to manage project dependencies.
 
+
 Create a directory called `showdown-editor` and recreate the following file structure:
 ```
 showdown-editor
