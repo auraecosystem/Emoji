@@ -89,4 +89,4 @@ This is the CLI way of doing:
 var conv = new showdown.Converter({strikethrough: true});
 ```
 
-**NOTE:** Please note that all options are ***DISABLED*** by default in the cli tool. This is for pratical reasons.
+**NOTE:** Please note that all of the "extra options" are ***DISABLED*** by default in the cli tool. This differs from the behavior in node/browser, in which some options, such as ghCodeBlocks, are enabled (for backwards compatibility and historical reasons).
