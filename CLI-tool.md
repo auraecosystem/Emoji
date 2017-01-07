@@ -88,3 +88,5 @@ This is the CLI way of doing:
 ```js
 var conv = new showdown.Converter({strikethrough: true});
 ```
+
+**NOTE:** Please note that all options are ***DISABLED*** by default in the cli tool. This is for pratical reasons.
