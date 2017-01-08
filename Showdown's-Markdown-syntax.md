@@ -334,9 +334,9 @@ Markdown uses an image syntax that is intended to resemble the syntax for links,
 
 Inline image syntax looks like this:
 
-    ![Alt text](/path/to/img.jpg)
+    ![Alt text](url/to/image)
 
-    ![Alt text](/path/to/img.jpg "Optional title")
+    ![Alt text](url/to/image "Optional title")
 
 That is:
 
@@ -359,7 +359,13 @@ Where “id” is the name of a defined image reference. Image references are de
 
 When the option `parseImgDimension`is activated, you can also define the image dimensions, like this:
 
-    ![Alt text](/path/to/img.jpg =250x250 "Optional title")
+    ![Alt text](url/to/image =250x250 "Optional title")
+
+or in reference style:
+
+    ![Alt text][id]
+    
+    [id]: url/to/image =250x250
 
 ## Tables
 
