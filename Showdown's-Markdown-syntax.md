@@ -32,9 +32,14 @@ of text
 ```
 
 If you DO want to add soft line breaks (which translate to `<br>` in HTML) to a paragraph, 
-you can do so by adding to space characters to the end of the line (`  `).
+you can do so by adding 3 space characters to the end of the line (`  `).
+
+You can also force every line break in paragraphs to translate to `<br>` (as Github does) by
+enabling the option **`simpleLineBreaks`**.
 
 ## Headings
+
+### Atx Style
 
 You can create a heading by adding one or more # symbols before your heading text. The number of # you use will determine the size of the heading. This is similar to [**atx style**][atx].
 
@@ -45,7 +50,25 @@ You can create a heading by adding one or more # symbols before your heading tex
 ###### The 6th largest heading (an <h6> tag)
 ```
 
-You can also use [**setext style**][setext] headings.
+The space between `#` and the heading text is not required but you can make that space mandatory by enabling the option **`requireSpaceBeforeHeadingText`**.
+
+You can wrap the headings in `#`. Both leading and trailing `#` will be removed.
+
+```md
+## My Heading ##
+```
+
+If, for some reason, you need to keep a leading or trailing `#`, you can either add a space or escape it:
+
+```md
+# # My header # #
+
+#\# My Header \# #
+```
+
+### Setext style
+
+You can also use [**setext style**][setext] headings, although only two levels are available.
 
 ```md
 This is an H1
@@ -58,7 +81,7 @@ This is an H2
 **Note:**    
 In live preview editors, when a paragraph is followed by a list it can cause an awkward effect.
 
-![awkward effect](http://i.imgur.com/YQ9iHTL.gif)
+![awkward effect][]
 
 You can prevent this by enabling the option **`smoothPreview`**.
 
@@ -117,7 +140,7 @@ Both bold and italic can use either a \* or an \_ around the text for styling. T
 
 ## Strikethrough
 
-With the option "strikethrough" enabled, Showdown supports strikethrough elements.
+With the option **`strikethrough`** enabled, Showdown supports strikethrough elements.
 The syntax is the same as GFM, that is, by adding two tilde (`~~`) characters around
 a word or groups of words.
 
@@ -125,13 +148,21 @@ a word or groups of words.
 a ~~strikethrough~~ element
 ```
 
+a ~~strikethrough~~ element
+
 ## Code formatting
 
 ### Inline formats
 
 Use single backticks (`) to format text in a special monospace format. Everything within the backticks appear as-is, with no other special formatting.
 
-    Here's an idea: why don't we take `SuperiorProject` and turn it into `**Reasonable**Project`.
+```md
+Here's an idea: why don't we take `SuperiorProject` and turn it into `**Reasonable**Project`.
+```
+
+```html
+<p>Here's an idea: why don't we take <code>SuperiorProject</code> and turn it into <code>**Reasonable**Project</code>.</p>
+```
 
 ### Multiple lines
 
@@ -143,7 +174,7 @@ To create blocks of code you should indent it by four spaces.
     code
 ```
 
-If the options `ghCodeBlocks` is activated (which is by default), you can use triple backticks (```) to format text as its own distinct block.
+If the options **`ghCodeBlocks`** is activated (which is by default), you can use triple backticks (```) to format text as its own distinct block.
 
     Check out this neat program I wrote:
 
@@ -177,7 +208,19 @@ You can make an ordered list by preceding list items with a number.
 3. Item 3
 ```
 
-It’s important to note that the actual numbers you use to mark the list have no effect on the HTML output Markdown produces. So you can use the same number in all items if you wish to.
+It’s important to note that the actual numbers you use to mark the list have no effect on the HTML output Showdown produces. So you can use the same number in all items if you wish to.
+
+### TaskLists (GFM Style)
+
+Showdown also supports GFM styled takslists if the **`tasklists`** option is enabled.
+
+```md
+ - [x] checked list item
+ - [ ] unchecked list item
+``` 
+
+ - [x] checked list item
+ - [ ] unchecked list item
 
 ### List syntax
 
@@ -202,7 +245,7 @@ To make lists look nice, you can wrap items with hanging indents:
 
 But if you want to be lazy, you don’t have to
 
-If one list item is separated by a blank line, Showdown will wrap the items in `<p>` tags in the HTML output.
+If one list item is separated by a blank line, Showdown will wrap all the list items in `<p>` tags in the HTML output.
 So this input:
 
 ```md
@@ -222,7 +265,7 @@ Results in:
 </ul>
 ```
 
-This behavior differs from other markdown implementations such as GFM (github) or commonmark.
+This differs from other markdown implementations such as GFM (github) or commonmark.  
 
 ### Nested blocks
 
@@ -267,6 +310,7 @@ You can create nested lists by indenting list items by **four** spaces.
 ```
 
 This behavior is consistent with the original spec but differs from other implementations suck as GFM or commonmark. Prior to version 1.5, you just needed to indent two spaces for it to be considered a sublist.
+You can disable the **four spaces requirement** with option **`disableForced4SpacesIndentedSublists`**
 
 To nest a third (or more) sublist level, you need to indent 4 extra spaces (or 1 extra tab) for each level.
 
@@ -297,8 +341,8 @@ To put a *indented style* code block within a list item, the code block needs to
 ```md
 1.  Some code:
 
-        var foo = 'bar';
-        console.log(foo);
+    var foo = 'bar';
+    console.log(foo);
 ```
 
 ## Links
@@ -313,10 +357,10 @@ link to <http://www.google.com/>
 this is my email <somedude@mail.com>
 ```
 
-In the case of email addreses, Showdown will also perform a bit of randomized decimal and hex entity-encoding to help obscure your address from address-harvesting spambots
+In the case of email addreses, Showdown will also perform a bit of randomized decimal and hex entity-encoding to help obscure your address from address-harvesting spambots.
+You can disable this obfuscation setting **`encodeEmails`** option to `false`.
 
-With the option "simplifiedAutoLink" enabled, Showdown will turn every valid URL it finds in the text body
-to links automatically for you, without the need to wrap them in `<>`.
+With the option **`simplifiedAutoLink`** enabled, Showdown will automagically turn every valid URL it finds in the text body to links for you, without the need to wrap them in `<>`.
 
 ```md
 link to http://www.google.com/
@@ -334,12 +378,18 @@ For example, to create a hyperlink to github.com/showdownjs/showdown, with a lin
 
 You can also use the reference style, like this:
 
-```
+```md
 this is a [link to google][1]
 
-some other text
-
 [1]: www.google.com
+```
+
+Showdown also supports implicit link references:
+
+```md
+this is a link to [google][]
+
+[google]: www.google.com
 ```
 
 ## Images
@@ -350,9 +400,11 @@ Markdown uses an image syntax that is intended to resemble the syntax for links,
 
 Inline image syntax looks like this:
 
-    ![Alt text](url/to/image)
+```
+![Alt text](url/to/image)
 
-    ![Alt text](url/to/image "Optional title")
+![Alt text](url/to/image "Optional title")
+```
 
 That is:
 
@@ -365,23 +417,39 @@ That is:
 
 Reference-style image syntax looks like this:
 
-    ![Alt text][id]
+```md
+![Alt text][id]
+```
 
 Where “id” is the name of a defined image reference. Image references are defined using syntax identical to link references:
 
-    [id]: url/to/image  "Optional title attribute"
+```md
+[id]: url/to/image  "Optional title attribute"
+```
+
+Implicit references are also supported in images, similar to what happens with links:
+
+```md
+![showdown logo][]
+
+[showdown logo]: http://showdownjs.github.io/demo/img/editor.logo.white.png
+```
 
 ### Image dimensions
 
-When the option `parseImgDimension`is activated, you can also define the image dimensions, like this:
+When the option **`parseImgDimension`** is activated, you can also define the image dimensions, like this:
 
-    ![Alt text](url/to/image =250x250 "Optional title")
+```md
+![Alt text](url/to/image =250x250 "Optional title")
+```
 
 or in reference style:
 
-    ![Alt text][id]
-    
-    [id]: url/to/image =250x250
+```md
+![Alt text][id]
+
+[id]: url/to/image =250x250
+```
 
 ## Tables
 
@@ -474,3 +542,4 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
 [atx]: http://www.aaronsw.com/2002/atx/intro
 [setext]: https://en.wikipedia.org/wiki/Setext
 [readme]: https://github.com/showdownjs/showdown/blob/master/README.md
+[awkward effect]: http://i.imgur.com/YQ9iHTL.gif
