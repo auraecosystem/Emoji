@@ -496,6 +496,20 @@ _   underscore
 !   exclamation mark
 ```
 
+## Mentions
+
+Showdown supports github mentions by enabling the option **`ghMentions`**. This will turn every `@username` into a link to their github profile.
+
+```md
+hey @tivie, check this out
+```
+
+Since version 1.6.2 you can customize the generated link in mentions with the option **`ghMentionsLink`**.
+For instance, setting this option to `http://mysite.com/{u}/profile`:
+
+```html
+<p>hey <a href="http://mysite.com/tivie/profile">@tivie</a>, check this out</a>
+```
 
 ## Known differences and Gotchas
 
