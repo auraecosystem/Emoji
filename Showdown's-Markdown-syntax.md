@@ -508,7 +508,7 @@ Since version 1.6.2 you can customize the generated link in mentions with the op
 For instance, setting this option to `http://mysite.com/{u}/profile`:
 
 ```html
-<p>hey <a href="http://mysite.com/tivie/profile">@tivie</a>, check this out</a>
+<p>hey <a href="http://mysite.com/tivie/profile">@tivie</a>, check this out</p>
 ```
 
 ## Known differences and Gotchas
@@ -549,7 +549,7 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
     </ul>
     ```
 
-    This new ruleset is based on the comments of Markdown's author John Gruber in the [Markdown discussion list][md-newsletter].
+This new ruleset is based on the comments of Markdown's author John Gruber in the [Markdown discussion list][md-newsletter].
 
 [md-spec]: http://daringfireball.net/projects/markdown/
 [md-newsletter]: https://pairlist6.pair.net/mailman/listinfo/markdown-discuss
