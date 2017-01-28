@@ -453,27 +453,6 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
 
     This new ruleset is based on the comments of Markdown's author John Gruber in the [Markdown discussion list][md-newsletter].
 
-
-
-* Markdown.pl creates empty title attributes for
-    inline-style images:
-
-        Here's an empty title on an inline-style
-        ![image](http://w3.org/Icons/valid-xhtml10).
-
-    Showdown doesn't
-
-
-* With crazy input, Markdown will mistakenly put `<strong>` or `<em>` tags in URLs:
-
-    ```html
-    <a href="<*Markdown adds em tags in here*>">
-    improbable URL
-    </a>
-    ```
-    
-    Showdown won't (for most cases anyway).  But still, don't do that.
-
 [md-spec]: http://daringfireball.net/projects/markdown/
 [md-newsletter]: https://pairlist6.pair.net/mailman/listinfo/markdown-discuss
 [atx]: http://www.aaronsw.com/2002/atx/intro
