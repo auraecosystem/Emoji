@@ -55,17 +55,33 @@ This is an H2
 -------------
 ```
 
-Showdown generates bookmarks anchors in titles automatically, by adding an id property to an heading.
-This behavior can be modified or disabled with options. See the option section in the README.md file
-for more information.
-
 **Note:**    
 In live preview editors, when a paragraph is followed by a list it can cause an awkward effect.
 
 ![awkward effect](http://i.imgur.com/YQ9iHTL.gif)
 
-You can prevent this by enabling the option "smoothPreview".
+You can prevent this by enabling the option **`smoothPreview`**.
 
+### Header IDs
+
+Showdown generates bookmarks anchors in titles automatically, by adding an id property to an heading.
+
+```md
+# My cool header with ID
+```
+
+```html
+<h1 id="mycoolheaderwithid">My cool header with ID</h1>
+```
+
+This behavior can be modified with options:
+
+ - **`noHeaderId`** disables automatic id generation; 
+ - **`ghCompatibleHeaderId`** generates header ids compatible with github style (spaces are replaced with dashes and a bunch of non alphanumeric chars are removed)
+ - **`prefixHeaderId`** adds a prefix to the generated header ids (either automatic or custom).
+ - **`headerLevelStart`** sets the header starting level. For instance, setting this to 3 means that `# header` will be converted to `<h3>`.
+
+Read the [README.md][readme] for more info
 
 ## Blockquotes
 
@@ -457,3 +473,4 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
 [md-newsletter]: https://pairlist6.pair.net/mailman/listinfo/markdown-discuss
 [atx]: http://www.aaronsw.com/2002/atx/intro
 [setext]: https://en.wikipedia.org/wiki/Setext
+[readme]: https://github.com/showdownjs/showdown/blob/master/README.md
