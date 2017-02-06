@@ -361,7 +361,7 @@ hello there @tivie
 ```
 
 
-## smoothLivePreview**: (boolean) [default false] Prevents weird effects in live previews due to incomplete input
+## smoothLivePreview
 
 |  type   | default | since | description|
 |:-------:|:-------:|:-----:|:-----------|
