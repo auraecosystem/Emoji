@@ -87,7 +87,7 @@ This changes the format of the generated header IDs: spaces are replaced with da
 **ghCompatibleHeaderId** = true
 
 ```html
-<h1 id="user-content-this-is-a-header-with-">This is a header with @#$%</h1>
+<h1 id="this-is-a-header-with-">This is a header with @#$%</h1>
 ```
 
 
