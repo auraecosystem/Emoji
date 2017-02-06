@@ -535,7 +535,7 @@ NOTE: Prior to version 1.6.1, emails would always be obfuscated through dec and 
 
 
 
-[prefixHeaderId]: #prefixheaderhd
+[prefixHeaderId]: #prefixheaderid
 [ghCompatibleHeaderId]: #ghcompatibleheaderid
 [simplifiedAutoLink]: #simplifiedautolink
 [tables]: #tables
