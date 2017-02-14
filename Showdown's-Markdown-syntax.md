@@ -511,6 +511,42 @@ For instance, setting this option to `http://mysite.com/{u}/profile`:
 <p>hey <a href="http://mysite.com/tivie/profile">@tivie</a>, check this out</p>
 ```
 
+## Handling HTML in markdown documents
+
+Showdown, in most cases, leaves HTML tags alone, leaving them untouched in the output document.
+
+```md
+some markdown **here**
+<div>this is *not* **parsed**</div>
+```
+
+```html
+<p>some markdown <strong>here</strong></p>
+<div>this is *not* **parsed**</div>
+```
+
+However, there are exceptions to this. With `<code>` and `<pre><code>` tags, their contents are always escaped.
+
+```md
+some markdown **here** with <code>foo & bar <baz></baz></code>
+```
+
+ ```html
+<p>some markdown <strong>here</strong> with <code>foo &amp; bar &lt;baz&gt;&lt;/baz&gt;</code></p>
+``` 
+
+If you wish to enable markdown parsing inside a specific HTML tag, you can enable it by using the html attribute **`markdown="1"`** or **`data-markdown="1"`**.
+
+```md
+some markdown **here**
+<div markdown="1">this is *not* **parsed**</div>
+```
+
+```html
+<p>some markdown <strong>here</strong></p>
+<div markdown="1"><p>this is <em>not</em> <strong>parsed</strong></p></div>
+```
+
 ## Known differences and Gotchas
 
 In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.  What follows is a list of all known deviations.  Please file an issue if you find more.
