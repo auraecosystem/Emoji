@@ -535,7 +535,7 @@ some markdown **here** with <code>foo & bar <baz></baz></code>
 <p>some markdown <strong>here</strong> with <code>foo &amp; bar &lt;baz&gt;&lt;/baz&gt;</code></p>
 ``` 
 
-If you wish to enable markdown parsing inside a specific HTML tag, you can enable it by using the html attribute **`markdown="1"`** or **`data-markdown="1"`**.
+If you wish to enable markdown parsing inside a specific HTML tag, you can enable it by using the html attribute **`markdown`** or  **`markdown="1"`**  or **`data-markdown="1"`**.
 
 ```md
 some markdown **here**
