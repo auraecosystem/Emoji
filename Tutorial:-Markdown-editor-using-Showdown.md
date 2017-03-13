@@ -15,7 +15,7 @@ showdown-editor
 ├── index.html
 ├── bower.json
 ├── js
-│   ├── script.css
+│   ├── script.js
 ├── css
 │   ├── style.css
 ```
