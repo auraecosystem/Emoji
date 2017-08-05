@@ -11,6 +11,7 @@
   + [Markdown editor using Showdown](https://github.com/showdownjs/showdown/wiki/Tutorial:-Markdown-editor-using-Showdown)
 + Cookbook
   + [Using language and output extensions together](https://github.com/showdownjs/showdown/wiki/Cookbook:-Using-language-and-output-extensions-on-the-same-block)
+  + [Adding default classes for HTML elements using an extension](https://github.com/showdownjs/showdown/wiki/Add-default-classes-for-each-HTML-element)
 
 ## Who uses Showdown (or a fork)
 
