@@ -32,8 +32,9 @@
 - [Tables](#tables)
 - [Mentions](#mentions)
 - [Handling HTML in markdown documents](#handling-html-in-markdown-documents)
-- [Escaping markdown entities](#escaping-markdown-entities)
-- [Escaping html tags](#escaping-html-tags)
+- [Escaping entities](#escaping-entities)
+  * [Escaping markdown entities](#escaping-markdown-entities)
+  * [Escaping html tags](#escaping-html-tags)
 - [Known differences and Gotchas](#known-differences-and-gotchas)
 
 ## Introduction
