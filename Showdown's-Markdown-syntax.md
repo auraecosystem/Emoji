@@ -30,9 +30,10 @@
   * [Image dimensions](#image-dimensions)
   * [Base64 encoded images](#base64-encoded-images)
 - [Tables](#tables)
-- [Escaping markdown entities](#escaping-markdown-entities)
 - [Mentions](#mentions)
 - [Handling HTML in markdown documents](#handling-html-in-markdown-documents)
+- [Escaping markdown entities](#escaping-markdown-entities)
+- [Escaping html tags](#escaping-html-tags)
 - [Known differences and Gotchas](#known-differences-and-gotchas)
 
 ## Introduction
@@ -551,31 +552,6 @@ You can also use other markdown syntax inside them.
 | zebra stripes | ~~are neat~~  |    $1 |
 ```
 
-## Escaping markdown entities
-
-Showdown allows you to use backslash (`\`) escapes to generate literal characters which would otherwise have special meaning in markdown’s syntax. For example, if you wanted to surround a word with literal underscores (instead of an HTML `<em>` tag), you can use backslashes before the unserscores, like this:
-
-```md
-\_literal underscores\_
-```
-
-Showdown provides backslash escapes for the following characters:
-
-```
-\   backslash
-`   backtick
-*   asterisk
-_   underscore
-{}  curly braces
-[]  square brackets
-()  parentheses
-#   hash mark
-+   plus sign
--   minus sign (hyphen)
-.   dot
-!   exclamation mark
-```
-
 ## Mentions
 
 Showdown supports github mentions by enabling the option **`ghMentions`**. This will turn every `@username` into a link to their github profile.
@@ -626,6 +602,41 @@ some markdown **here**
 <p>some markdown <strong>here</strong></p>
 <div markdown="1"><p>this is <em>not</em> <strong>parsed</strong></p></div>
 ```
+
+## Escaping entities
+
+### Escaping markdown entities
+
+Showdown allows you to use backslash (`\`) escapes to generate literal characters which would otherwise have special meaning in markdown’s syntax. For example, if you wanted to surround a word with literal underscores (instead of an HTML `<em>` tag), you can use backslashes before the unserscores, like this:
+
+```md
+\_literal underscores\_
+```
+
+Showdown provides backslash escapes for the following characters:
+
+```
+\   backslash
+`   backtick
+*   asterisk
+_   underscore
+{}  curly braces
+[]  square brackets
+()  parentheses
+#   hash mark
++   plus sign
+-   minus sign (hyphen)
+.   dot
+!   exclamation mark
+```
+
+### Escaping HTML tags
+
+Since [version 1.7.2](https://github.com/showdownjs/showdown/tree/1.7.2) backslash escaping HTML tags is supported when `backslashEscapesHTMLTags` option is enabled.
+
+```md
+\<div>a literal div\</div>
+``` 
 
 ## Known differences and Gotchas
 
