@@ -205,7 +205,7 @@ Here's an idea: why don't we take `SuperiorProject` and turn it into `**Reasonab
 
 To create blocks of code you should indent it by four spaces.
 
-```
+```md
     this is a piece
     of
     code
@@ -351,7 +351,7 @@ You can disable the **four spaces requirement** with option **`disableForced4Spa
 
 To nest a third (or more) sublist level, you need to indent 4 extra spaces (or 1 extra tab) for each level.
 
-```
+```md
 1.  level 1
     1.  Level 2
         *   Level 3
@@ -437,7 +437,7 @@ Markdown uses an image syntax that is intended to resemble the syntax for links,
 
 Inline image syntax looks like this:
 
-```
+```md
 ![Alt text](url/to/image)
 
 ![Alt text](url/to/image "Optional title")
@@ -495,14 +495,14 @@ Since base64 encoded images are usually extremely long lines of text, wrapping i
 You can add newlines arbitrarily, as long as they are added after the `,` character.
 
 **inline style**
-```
+```md
 ![Alt text](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAADCAIAAAA7l
 jmRAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAY
 SURBVBhXYwCC/2AAZYEoOAMs8Z+BgQEAXdcR7/Q1gssAAAAASUVORK5CYII=)
 ```
 
 **reference style**
-```
+```md
 ![Alt text][id]
 
 [id]:
@@ -543,7 +543,7 @@ You also don't need to make the raw Markdown line up prettily.
 
 You can also use other markdown syntax inside them.
 
-```
+```md
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
 | **col 3 is**  | right-aligned | $1600 |
@@ -638,8 +638,7 @@ In most cases, Showdown's output is identical to that of Perl Markdown v1.0.2b7.
         </div>
 
 
-* You can only nest square brackets in link titles to a
-    depth of two levels:
+* You can only nest square brackets in link titles to a depth of two levels:
 
         [[fine]](http://www.github.com/)
         [[[broken]]](http://www.github.com/)
