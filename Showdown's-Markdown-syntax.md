@@ -493,7 +493,7 @@ or in reference style:
 ### Base64 encoded images
 
 Showdown also supports Base64 encoded images, both reference and inline style.
-Since base64 encoded images are usually extremely long lines of text, wrapping is supported.
+**Since version 1.7.4**, wrapping base64 strings, which are usually extremely long lines of text, is supported.
 You can add newlines arbitrarily, as long as they are added after the `,` character.
 
 **inline style**
