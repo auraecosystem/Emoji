@@ -7,7 +7,7 @@ Native emoji support was introduced in version 1.8.0. Please note that github ch
 As of 2017-10-24, here's the list of github's emojis and showdown's support of them.
 
 |gh emoji|code|supported|
-|---|---|---|
+|:---:|:---:|---|
 |:+1:|`:+1:`|true|
 |:-1:|`:-1:`|true|
 |:100:|`:100:`|true|
