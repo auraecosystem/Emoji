@@ -6,6 +6,7 @@
 + [CLI Tool](https://github.com/showdownjs/showdown/wiki/CLI-tool)
 + [Markdown's XSS Vulnerability (and how to mitigate it)](https://github.com/showdownjs/showdown/wiki/Markdown's-XSS-Vulnerability-(and-how-to-mitigate-it))
 + [Extensions](extensions)
++ [Emoji list](emojis)
 + [Contributing](contributing)
 + Tutorials
   + [Markdown editor using Showdown](https://github.com/showdownjs/showdown/wiki/Tutorial:-Markdown-editor-using-Showdown)
