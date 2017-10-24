@@ -1,10 +1,12 @@
 ## Introduction
 
-Native emoji support was introduced in version 1.8.0. Please note that github changes emoji codes from time to time. So if you find one that is wrong or missing, please raise an issue.
+Native emoji support was introduced in version 1.8.0. Not all github emojis are supported (only those who correspond to unicode). Please check this list to know more.
+
+Also, note that g
 
 ## Emoji List
 
-As of 2017-10-24, here's the list of github's emojis and showdown's support of them.
+As of 2017-10-24, here's the list of github's emojis and showdown's support of them. Github changes emoji codes from time to time. So if you find one that is wrong or missing from the following list, please raise an issue.
 
 |gh emoji|code|supported|
 |:---:|:---:|---|
