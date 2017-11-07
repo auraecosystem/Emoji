@@ -2,14 +2,13 @@
 
 Native emoji support was introduced in version 1.8.0. Not all github emojis are supported (only those who correspond to unicode). Please check this list to know more.
 
-Also, note that g
-
 ## Emoji List
 
 As of 2017-10-24, here's the list of github's emojis and showdown's support of them. Github changes emoji codes from time to time. So if you find one that is wrong or missing from the following list, please raise an issue.
 
 |gh emoji|code|supported|
 |:---:|:---:|---|
+|<img width="20" height="20" align="absmiddle" src="https://i.imgur.com/M3IhwdU.png">|`:showdown:`|true|
 |:+1:|`:+1:`|true|
 |:-1:|`:-1:`|true|
 |:100:|`:100:`|true|
@@ -946,7 +945,7 @@ As of 2017-10-24, here's the list of github's emojis and showdown's support of t
 |:o:|`:o:`|true|
 |:o2:|`:o2:`|true|
 |:ocean:|`:ocean:`|true|
-|:octocat:|`:octocat:`|false|
+|:octocat:|`:octocat:`|true|
 |:octopus:|`:octopus:`|true|
 |:oden:|`:oden:`|true|
 |:office:|`:office:`|true|
