@@ -9,6 +9,7 @@
 - [Blockquotes](#blockquotes)
 - [Bold and Italic](#bold-and-italic)
 - [Strikethrough](#strikethrough)
+- [Emojis](#emojis)
 - [Code formatting](#code-formatting)
   * [Inline formats](#inline-formats)
   * [Multiple lines](#multiple-lines)
@@ -188,6 +189,16 @@ a ~~strikethrough~~ element
 ```
 
 a ~~strikethrough~~ element
+
+## Emojis
+
+Since version 1.8.0, showdown supports github's emojis. A complete list of available emojis can be foun [here][emoji list].
+
+```md
+this is a :smile: smile emoji
+```
+
+this is a :smile: smile emoji
 
 ## Code formatting
 
@@ -684,3 +695,4 @@ This new ruleset is based on the comments of Markdown's author John Gruber in th
 [setext]: https://en.wikipedia.org/wiki/Setext
 [readme]: https://github.com/showdownjs/showdown/blob/master/README.md
 [awkward effect]: http://i.imgur.com/YQ9iHTL.gif
+[emoji list]: https://github.com/showdownjs/showdown/wiki/emojis
