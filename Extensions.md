@@ -59,7 +59,7 @@ Sub extensions object should have a type property (that defines the type of the 
 
    For example, if you wanted to change `<div class="header">` to be `<header>`, you could implement an output modifier.
 
-   They have the lowest priority in the subparser order, which means they are called right before the cleanup step and after all other subparsers are called. 
+   They have the lowest priority in the subparser order, which means they are called right before the cleanup step and after all other subparsers are called.
 
 ### Regex and Replace properties
 
