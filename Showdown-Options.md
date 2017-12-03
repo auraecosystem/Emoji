@@ -1,4 +1,64 @@
-To learn how to set and get options, please check Showdown's API documentation.
+# Setting options
+
+Options can be set:
+
+## Globally
+
+Setting a "global" option affects all instances of showdown
+
+```js
+showdown.setOption('optionKey', 'value');
+```
+
+## Locally
+Setting a "local" option only affects the specified Converter object. 
+Local options can be set:
+
+ * **through the constructor**
+    ```js
+    var converter = new showdown.Converter({optionKey: 'value'});
+    // example of multiple options
+    var converter = new showdown.Converter({tables: true, strikethrough: true});
+    ```
+
+ * **through the setOption() method**
+    ```js
+    var converter = new showdown.Converter();
+    converter.setOption('optionKey', 'value');
+    ```
+
+# Getting an option
+
+Showdown provides 2 methods (both local and global) to retrieve previous set options.
+
+## getOption()
+
+```js
+// Global
+var myOption = showdown.getOption('optionKey');
+
+//Local
+var myOption = converter.getOption('optionKey');
+```
+
+## getOptions()
+
+```js
+// Global
+var showdownGlobalOptions = showdown.getOptions();
+
+//Local
+var thisConverterSpecificOptions = converter.getOptions();
+```
+
+### Retrieve the default options
+
+You can get showdown's default options with:
+```js
+var defaultOptions = showdown.getDefaultOptions();
+```
+
+# Valid Options
 
 Please note that until version 1.6.0, all of these options are ***DISABLED*** by default in the cli tool.
 
