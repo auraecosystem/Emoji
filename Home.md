@@ -38,7 +38,7 @@ Showdown.js extension to filter XSS, using leizongmin/js-xss
 Table of Contents extension for showdown.js
 + [showdown-footnotes](https://github.com/Kriegslustig/showdown-footnotes)   
 Simply footnotes for Showdown.js
-+ [katex-latex](https://obedm503.github.io/katex-latex/)   
++ [katex-latex](https://obedm503.github.io/showdown-katex/)   
 Showdown extension to display math using KaTeX and LaTeX or AsciiMath
 
 If you have a showdown extension you would like to add here, you can raise an issue to let us know.
