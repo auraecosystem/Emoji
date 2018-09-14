@@ -165,8 +165,8 @@ It's also loaded conditionaly, in order to make it compatible with different loa
 
 Showdown does the following escape/normalization:
 
- - Replaces `~` (tilde) with `~T`
- - Replaces `$` (dollar sign) with `~D`
+ - Replaces `¨` (trema) with `¨T`
+ - Replaces `$` (dollar sign) with `¨D`
  - Normalizes line endings (`\r`, `\r\n` are converted into `\n`)
  - uses `\r` as a char placeholder
 
