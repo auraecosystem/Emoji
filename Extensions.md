@@ -14,7 +14,7 @@ var converter = new showdown.Converter({ extensions: ['twitter'] });
 
 ```js
 // Using a bundled extension
-var Showdown = require('showdown');
+var showdown = require('showdown');
 var converter = new showdown.Converter({ extensions: ['twitter'] });
 
 // Using a custom extension
