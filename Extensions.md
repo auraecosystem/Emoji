@@ -2,11 +2,12 @@ Showdown allows additional functionality to be loaded via extensions.
 
 # Client-side Extension Usage
 
-```js
+```html
 <script src="src/showdown.js" />
 <script src="src/extensions/twitter.js" />
-
+<script>
 var converter = new showdown.Converter({ extensions: ['twitter'] });
+</script>
 ```
 
 # Server-side Extension Usage
@@ -19,6 +20,13 @@ var converter = new showdown.Converter({ extensions: ['twitter'] });
 // Using a custom extension
 var mine = require('./custom-extensions/mine');
 var converter = new showdown.Converter({ extensions: ['twitter', mine] });
+```
+
+# CLI Extension Usage
+
+Extensions can be loaded while using the CLI tool using the `-e` flag.
+```
+showdown -e twitter -i foo.md -o bar.html
 ```
 
 # Creating Showdown Extensions
@@ -129,7 +137,7 @@ This can be accomplished by calling `showdown.extension` function, where the fir
 showdown.extension('myext', myext);
 ```
 
-### Implementation Concerns
+## Implementation Concerns
 
 One bit which should be taken into account is maintaining both client-side and server-side compatibility.  This can be achieved with a few lines of boilerplate code. 
 
@@ -161,7 +169,7 @@ In the code above, the extension definition is wrapped in a self-executing funct
 
 It's also loaded conditionaly, in order to make it compatible with different loading mechanisms (such as browser, CommonJS or AMD).
 
-### Gotchas
+## Gotchas
 
 Showdown does the following escape/normalization:
 
@@ -175,7 +183,7 @@ This happens **before language extensions** are run, which means that if your ex
 **This only applies to language extensions since these chars are unescaped before output extensions are run.**
 
 
-### Testing Extensions
+## Testing Extensions
 
 The showdown test runner is setup to automatically test cases for extensions.  To add test cases for an extension, create a new folder under `./test/extensions` which matches the name of the `.js` file in `./src/extensions`.  Place any test cases into the filter using the md/html format and they will automatically be run when tests are run.
 
