@@ -3,8 +3,8 @@ Showdown allows additional functionality to be loaded via extensions.
 # Client-side Extension Usage
 
 ```html
-<script src="src/showdown.js" />
-<script src="src/extensions/twitter.js" />
+<script src="src/showdown.js"></script>
+<script src="src/extensions/twitter.js"></script>
 <script>
 var converter = new showdown.Converter({ extensions: ['twitter'] });
 </script>
