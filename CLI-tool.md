@@ -69,8 +69,8 @@ Here's a list of options for makehtml command
 
 ### Option -e/--extensions
 
- + short: -a
- + alias: --append
+ + short: -e
+ + alias: --extension
  + Description: Load the specified extensions. Should be valid paths to node compatible extensions
  + Examples:
    + `showdown makehtml -e ~/twitter.js -e ~/youtube.js`
