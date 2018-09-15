@@ -24,13 +24,12 @@ const classMap = {
 const bindings = Object.keys(classMap)
   .map(key => ({
     type: 'output',
-    regex: new RegExp(`<${key}>`, 'g'),
-    replace: `<${key} class="${classMap[key]}">`
+    regex: new RegExp(`<${key}(.*)>`, 'g'),
+    replace: `<${key} class="${classMap[key]}" $1>`
   }));
 
 const conv = new showdown.Converter({
-  extensions: [...bindings],
-  noHeaderId: true // important to add this, else regex match doesn't work
+  extensions: [...bindings]
 });
 
 const text = `
@@ -57,4 +56,6 @@ This would output something like this:
 
 
 ---
-Credits for this extension go to [@zusamann](https://github.com/zusamann) (original issue can be [consulted here](https://github.com/showdownjs/showdown/issues/376)). Kudos for his contribution!
+Credits for this extension go to [@zusamann](https://github.com/zusamann) (original issue can be [consulted here](https://github.com/showdownjs/showdown/issues/376)).
+
+Updated by [@Kameelridder](https://github.com/Kameelridder) (original issue can be [consulted here](https://github.com/showdownjs/showdown/issues/509))
