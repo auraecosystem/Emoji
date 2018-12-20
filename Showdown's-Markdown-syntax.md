@@ -359,7 +359,7 @@ You can create nested lists by indenting list items by **four** spaces.
 3.  Item 3
 ```
 
-This behavior is consistent with the original spec but differs from other implementations suck as GFM or commonmark. Prior to version 1.5, you just needed to indent two spaces for it to be considered a sublist.
+This behavior is consistent with the original spec but differs from other implementations such as GFM or commonmark. Prior to version 1.5, you just needed to indent two spaces for it to be considered a sublist.
 You can disable the **four spaces requirement** with option **`disableForced4SpacesIndentedSublists`**
 
 To nest a third (or more) sublist level, you need to indent 4 extra spaces (or 1 extra tab) for each level.
