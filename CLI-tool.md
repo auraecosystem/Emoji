@@ -75,20 +75,23 @@ Here's a list of options for makehtml command
  + Examples:
    + `showdown makehtml -e ~/twitter.js -e ~/youtube.js`
 
-### Extra options (version 2 onward)
+### Option -c/--config
 
-If you specify any supported showdown options, those will be passed to the converter. For instance, if you want to activate strikethrough support, you can run the following command:
+(since v2.0.1)
+
+ + short: -c
+ + alias: --config
+ + Description: Enables/disables parser options.
+ + Examples:
+   + `showdown makehtml -i foo.md -o bar.html -c strikethrough`
+   + `showdown makehtml -i foo.md -o bar.html -c strikethrough -c emoji`
+
+#### Lgeacy extra options
+
+In showdown's version 1, if you specify any supported showdown options, those will be passed to the converter. For instance, if you want to activate strikethrough support, you can run the following command:
 
 ```
-showdown makehtml -i foo.md -o bar.html -c strikethrough
-showdown makehtml -i foo.md -o bar.html -c strikethrough -c emoji
-```
-
-This is the CLI way of doing:
-
-```js
-var conv = new showdown.Converter({strikethrough: true});
-var conv = new showdown.Converter({strikethrough: true, emoji: true});
+showdown makehtml -i foo.md -o bar.html --strikethrough
 ```
 
 **NOTE:** Please note that all of the "extra options" are ***DISABLED*** by default in the cli tool. This differs from the behavior in node/browser, in which some options, such as ghCodeBlocks, are enabled (for backwards compatibility and historical reasons).
